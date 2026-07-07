@@ -142,7 +142,7 @@ shadow-[0_0_40px_rgba(255,20,147,.35)]">
               src={mendy}
               alt="Mendy"
               initial={{
-                opacity: 1,
+                opacity: 0,
                 scale: 0.7,
                 y: 30
               }}
@@ -152,8 +152,8 @@ shadow-[0_0_40px_rgba(255,20,147,.35)]">
                 y: 0
               }}
               transition={{
-                delay: 1.5,
-                duration: 1.2
+                delay: 14.5,
+                duration: 4.2
               }}
               className="
     relative
